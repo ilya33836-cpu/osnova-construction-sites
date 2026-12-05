@@ -10,6 +10,8 @@ const slides=$$('.hero-slide'),dots=$$('.slide-dot');let active=0;
 const heroData=[['Тишина большого города','Квартира · 86 м² · Москва','quiet-city'],['Место для новых идей','Офис · 320 м² · Москва','open-office'],['Новый взгляд на здание','Фасад · 740 м² · Москва','urban-facade']];
 function showSlide(n){active=(n+slides.length)%slides.length;slides.forEach((s,i)=>s.classList.toggle('active',i===active));dots.forEach((d,i)=>{d.classList.toggle('active',i===active);d.setAttribute('aria-pressed',String(i===active));});$('#slide-count').textContent=`${active+1} / ${slides.length}`;const [title,meta,slug]=heroData[active];$('#hero-project-link').textContent=title;$('#hero-project-link').href=`/projects/${slug}/`;$('#hero-project-meta').textContent=meta;}
 if(slides.length){dots.forEach(d=>d.addEventListener('click',()=>showSlide(Number(d.dataset.slide))));$('#slide-prev').addEventListener('click',()=>showSlide(active-1));$('#slide-next').addEventListener('click',()=>showSlide(active+1));}
+const heroScene=$('.hero');
+if(heroScene&&matchMedia('(pointer:fine)').matches&&!matchMedia('(prefers-reduced-motion: reduce)').matches){heroScene.addEventListener('pointermove',e=>{const r=heroScene.getBoundingClientRect();heroScene.style.setProperty('--pointer-x',((e.clientX-r.left)/r.width-.5).toFixed(3));heroScene.style.setProperty('--pointer-y',((e.clientY-r.top)/r.height-.5).toFixed(3));});heroScene.addEventListener('pointerleave',()=>{heroScene.style.setProperty('--pointer-x','0');heroScene.style.setProperty('--pointer-y','0');});}
 const calc=$('#calculator-form');
 const rub=n=>new Intl.NumberFormat('ru-RU',{style:'currency',currency:'RUB',maximumFractionDigits:0}).format(n);
 if(calc){
