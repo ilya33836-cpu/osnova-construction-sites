@@ -104,4 +104,5 @@ html{background:#10151c}body{background:radial-gradient(ellipse at 82% 8%,#26323
 }
 @media(hover:none){.service:hover{transform:none}}
 @media(max-width:850px){.nav.open{background:rgba(13,18,24,.99)}}
+form .button:hover,form .button:focus-visible{background:#f2dfb6!important;color:#181715!important;border-color:#f2dfb6!important}
 
