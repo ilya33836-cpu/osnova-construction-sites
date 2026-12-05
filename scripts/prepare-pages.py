@@ -21,7 +21,7 @@ for path in site.rglob("*"):
     content = content.replace(old, f"https://ilya33836-cpu.github.io{prefix}/")
     content = content.replace('name="robots" content="noindex,nofollow"', 'name="robots" content="index,follow"')
     if path.suffix == ".html":
-        content = re.sub(r'((?:href|src)=["\'])/(?!/)', rf'\g<1>{prefix}/', content)
+        content = re.sub(r'((?:href|src|data-gallery)=["\'])/(?!/)', rf'\g<1>{prefix}/', content)
     elif path.suffix == ".css":
         content = content.replace("url(/", f"url({prefix}/").replace("url(\"/", f"url(\"{prefix}/")
     else:
