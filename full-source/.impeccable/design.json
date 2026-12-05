@@ -1,0 +1,401 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-05T10:25:31.936999+00:00",
+  "title": "Design System: ОСНОВА",
+  "extensions": {
+    "colorMeta": {
+      "ink": {
+        "role": "neutral",
+        "displayName": "Графит",
+        "tonalRamp": [
+          "oklch(15% 0.0140 145.2)",
+          "oklch(27% 0.0140 145.2)",
+          "oklch(38% 0.0140 145.2)",
+          "oklch(49% 0.0140 145.2)",
+          "oklch(61% 0.0140 145.2)",
+          "oklch(73% 0.0140 145.2)",
+          "oklch(85% 0.0140 145.2)",
+          "oklch(95% 0.0140 145.2)"
+        ]
+      },
+      "green": {
+        "role": "primary",
+        "displayName": "Глубокий оливковый",
+        "tonalRamp": [
+          "oklch(15% 0.0200 151.3)",
+          "oklch(27% 0.0330 151.3)",
+          "oklch(38% 0.0330 151.3)",
+          "oklch(49% 0.0330 151.3)",
+          "oklch(61% 0.0330 151.3)",
+          "oklch(73% 0.0330 151.3)",
+          "oklch(85% 0.0330 151.3)",
+          "oklch(95% 0.0150 151.3)"
+        ]
+      },
+      "green-hover": {
+        "role": "primary",
+        "displayName": "Тёмный оливковый",
+        "tonalRamp": [
+          "oklch(15% 0.0200 155.3)",
+          "oklch(27% 0.0269 155.3)",
+          "oklch(38% 0.0269 155.3)",
+          "oklch(49% 0.0269 155.3)",
+          "oklch(61% 0.0269 155.3)",
+          "oklch(73% 0.0269 155.3)",
+          "oklch(85% 0.0269 155.3)",
+          "oklch(95% 0.0150 155.3)"
+        ]
+      },
+      "accent": {
+        "role": "primary",
+        "displayName": "Светлый шалфей",
+        "tonalRamp": [
+          "oklch(15% 0.0200 117.0)",
+          "oklch(27% 0.0400 117.0)",
+          "oklch(38% 0.0669 117.0)",
+          "oklch(49% 0.0669 117.0)",
+          "oklch(61% 0.0669 117.0)",
+          "oklch(73% 0.0669 117.0)",
+          "oklch(85% 0.0450 117.0)",
+          "oklch(95% 0.0150 117.0)"
+        ]
+      },
+      "accent-hover": {
+        "role": "primary",
+        "displayName": "Светлый шалфей при наведении",
+        "tonalRamp": [
+          "oklch(15% 0.0200 117.5)",
+          "oklch(27% 0.0400 117.5)",
+          "oklch(38% 0.0548 117.5)",
+          "oklch(49% 0.0548 117.5)",
+          "oklch(61% 0.0548 117.5)",
+          "oklch(73% 0.0548 117.5)",
+          "oklch(85% 0.0450 117.5)",
+          "oklch(95% 0.0150 117.5)"
+        ]
+      },
+      "gray": {
+        "role": "neutral",
+        "displayName": "Светлый камень",
+        "tonalRamp": [
+          "oklch(15% 0.0045 134.8)",
+          "oklch(27% 0.0045 134.8)",
+          "oklch(38% 0.0045 134.8)",
+          "oklch(49% 0.0045 134.8)",
+          "oklch(61% 0.0045 134.8)",
+          "oklch(73% 0.0045 134.8)",
+          "oklch(85% 0.0045 134.8)",
+          "oklch(95% 0.0045 134.8)"
+        ]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Серо-зелёный",
+        "tonalRamp": [
+          "oklch(15% 0.0146 149.1)",
+          "oklch(27% 0.0146 149.1)",
+          "oklch(38% 0.0146 149.1)",
+          "oklch(49% 0.0146 149.1)",
+          "oklch(61% 0.0146 149.1)",
+          "oklch(73% 0.0146 149.1)",
+          "oklch(85% 0.0146 149.1)",
+          "oklch(95% 0.0146 149.1)"
+        ]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Разделитель",
+        "tonalRamp": [
+          "oklch(15% 0.0108 136.6)",
+          "oklch(27% 0.0108 136.6)",
+          "oklch(38% 0.0108 136.6)",
+          "oklch(49% 0.0108 136.6)",
+          "oklch(61% 0.0108 136.6)",
+          "oklch(73% 0.0108 136.6)",
+          "oklch(85% 0.0108 136.6)",
+          "oklch(95% 0.0108 136.6)"
+        ]
+      },
+      "white": {
+        "role": "neutral",
+        "displayName": "Белый",
+        "tonalRamp": [
+          "oklch(15% 0.0000 89.9)",
+          "oklch(27% 0.0000 89.9)",
+          "oklch(38% 0.0000 89.9)",
+          "oklch(49% 0.0000 89.9)",
+          "oklch(61% 0.0000 89.9)",
+          "oklch(73% 0.0000 89.9)",
+          "oklch(85% 0.0000 89.9)",
+          "oklch(95% 0.0000 89.9)"
+        ]
+      },
+      "error": {
+        "role": "neutral",
+        "displayName": "Ошибка",
+        "tonalRamp": [
+          "oklch(15% 0.0200 28.8)",
+          "oklch(27% 0.0400 28.8)",
+          "oklch(38% 0.0700 28.8)",
+          "oklch(49% 0.1100 28.8)",
+          "oklch(61% 0.1100 28.8)",
+          "oklch(73% 0.0800 28.8)",
+          "oklch(85% 0.0450 28.8)",
+          "oklch(95% 0.0150 28.8)"
+        ]
+      },
+      "green-wash": {
+        "role": "neutral",
+        "displayName": "Зелёная дымка",
+        "tonalRamp": [
+          "oklch(15% 0.0127 126.4)",
+          "oklch(27% 0.0127 126.4)",
+          "oklch(38% 0.0127 126.4)",
+          "oklch(49% 0.0127 126.4)",
+          "oklch(61% 0.0127 126.4)",
+          "oklch(73% 0.0127 126.4)",
+          "oklch(85% 0.0127 126.4)",
+          "oklch(95% 0.0127 126.4)"
+        ]
+      },
+      "focus": {
+        "role": "neutral",
+        "displayName": "Фокус",
+        "tonalRamp": [
+          "oklch(15% 0.0200 128.3)",
+          "oklch(27% 0.0400 128.3)",
+          "oklch(38% 0.0700 128.3)",
+          "oklch(49% 0.0847 128.3)",
+          "oklch(61% 0.0847 128.3)",
+          "oklch(73% 0.0800 128.3)",
+          "oklch(85% 0.0450 128.3)",
+          "oklch(95% 0.0150 128.3)"
+        ]
+      },
+      "field-border": {
+        "role": "neutral",
+        "displayName": "Контур поля",
+        "tonalRamp": [
+          "oklch(15% 0.0200 133.0)",
+          "oklch(27% 0.0277 133.0)",
+          "oklch(38% 0.0277 133.0)",
+          "oklch(49% 0.0277 133.0)",
+          "oklch(61% 0.0277 133.0)",
+          "oklch(73% 0.0277 133.0)",
+          "oklch(85% 0.0277 133.0)",
+          "oklch(95% 0.0150 133.0)"
+        ]
+      },
+      "outline-border": {
+        "role": "neutral",
+        "displayName": "Контур действия",
+        "tonalRamp": [
+          "oklch(15% 0.0177 145.4)",
+          "oklch(27% 0.0177 145.4)",
+          "oklch(38% 0.0177 145.4)",
+          "oklch(49% 0.0177 145.4)",
+          "oklch(61% 0.0177 145.4)",
+          "oklch(73% 0.0177 145.4)",
+          "oklch(85% 0.0177 145.4)",
+          "oklch(95% 0.0150 145.4)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Первый экран",
+        "purpose": "Крупное предложение на фотографии; размеры меняются на мобильных и широких экранах."
+      },
+      "headline": {
+        "displayName": "Заголовок раздела",
+        "purpose": "Начало содержательного блока."
+      },
+      "title": {
+        "displayName": "Подзаголовок",
+        "purpose": "Название темы внутри раздела; карточки имеют локальные варианты."
+      },
+      "body": {
+        "displayName": "Основной текст",
+        "purpose": "Русский текст, описания и пояснения."
+      },
+      "label": {
+        "displayName": "Подпись",
+        "purpose": "Постоянные подписи полей и элементы навигации."
+      },
+      "button": {
+        "displayName": "Действие",
+        "purpose": "Текст стандартной кнопки."
+      }
+    },
+    "shadows": [
+      {
+        "name": "mega-menu",
+        "value": "0 18px 30px #15241618",
+        "purpose": "Только раскрытая навигация на широком экране."
+      },
+      {
+        "name": "mobile-menu",
+        "value": "0 15px 25px #18271715",
+        "purpose": "Раскрытое меню до 760px."
+      }
+    ],
+    "motion": [
+      {
+        "name": "control-state",
+        "value": "0.2s ease",
+        "purpose": "Фон, текст и границы кнопок; поворот управляющих знаков."
+      },
+      {
+        "name": "hero-fade",
+        "value": "0.65s ease-out",
+        "purpose": "Ручная смена фотографии первого экрана."
+      },
+      {
+        "name": "photo-zoom",
+        "value": "0.5s ease-out",
+        "purpose": "Небольшое увеличение фотографий услуг и проектов при наведении."
+      },
+      {
+        "name": "project-caption",
+        "value": "0.25s ease-out",
+        "purpose": "Появление нижней строки перехода на фото проекта."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "none",
+        "purpose": "При prefers-reduced-motion: reduce отключить переходы, анимации и плавную прокрутку."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "wide-min",
+        "value": "1600px"
+      },
+      {
+        "name": "compact-desktop-max",
+        "value": "1250px"
+      },
+      {
+        "name": "tablet-max",
+        "value": "1000px"
+      },
+      {
+        "name": "mobile-max",
+        "value": "760px"
+      },
+      {
+        "name": "narrow-mobile-max",
+        "value": "380px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Основная кнопка",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Оливковое действие на светлой поверхности.",
+      "html": "<div><button class=\"ds-btn-primary\">Обсудить проект</button></div>",
+      "css": ".ds-btn-primary{display:inline-flex;align-items:center;justify-content:center;gap:14px;min-height:54px;padding:15px 26px;border:1px solid transparent;border-radius:var(--radius,3px);font:500 .9375rem/1.4 var(--body,'Golos Text',Arial,sans-serif);text-align:center;cursor:pointer;transition:background .2s,color .2s,border-color .2s;background:var(--green,#344638);color:var(--white,#fff);}.ds-btn-primary:hover{background:var(--green-hover,#243329);}.ds-btn-primary:focus-visible{outline:2px solid #5b733c;outline-offset:5px;}.ds-btn-primary:disabled{opacity:.55;cursor:wait}@media(prefers-reduced-motion:reduce){.ds-btn-primary{transition:none}}"
+    },
+    {
+      "name": "Светлая кнопка",
+      "kind": "button",
+      "refersTo": "button-light",
+      "description": "Главное действие на фото или оливковом фоне.",
+      "html": "<div style=\"padding:24px;background:#344638\"><button class=\"ds-btn-light\">Обсудить проект</button></div>",
+      "css": ".ds-btn-light{display:inline-flex;align-items:center;justify-content:center;gap:14px;min-height:54px;padding:15px 26px;border:1px solid transparent;border-radius:var(--radius,3px);font:500 .9375rem/1.4 var(--body,'Golos Text',Arial,sans-serif);text-align:center;cursor:pointer;transition:background .2s,color .2s,border-color .2s;background:var(--accent,#d5dfad);color:var(--ink,#202620);}.ds-btn-light:hover{background:var(--accent-hover,#e3ecc3);}.ds-btn-light:focus-visible{outline:2px solid #5b733c;outline-offset:5px;}.ds-btn-light:disabled{opacity:.55;cursor:wait}@media(prefers-reduced-motion:reduce){.ds-btn-light{transition:none}}"
+    },
+    {
+      "name": "Контурная кнопка",
+      "kind": "button",
+      "refersTo": "button-outline",
+      "description": "Вторичное действие на светлом фоне.",
+      "html": "<div><button class=\"ds-btn-outline\">Обсудить проект</button></div>",
+      "css": ".ds-btn-outline{display:inline-flex;align-items:center;justify-content:center;gap:14px;min-height:54px;padding:15px 26px;border:1px solid transparent;border-radius:var(--radius,3px);font:500 .9375rem/1.4 var(--body,'Golos Text',Arial,sans-serif);text-align:center;cursor:pointer;transition:background .2s,color .2s,border-color .2s;background:transparent;color:var(--ink,#202620);border-color:#b9c3b9;}.ds-btn-outline:hover{background:var(--gray,#f3f5f2);border-color:var(--green,#344638);}.ds-btn-outline:focus-visible{outline:2px solid #5b733c;outline-offset:5px;}.ds-btn-outline:disabled{opacity:.55;cursor:wait}@media(prefers-reduced-motion:reduce){.ds-btn-outline{transition:none}}"
+    },
+    {
+      "name": "Кнопка на фотографии",
+      "kind": "button",
+      "refersTo": "button-transparent",
+      "description": "Вторичное действие на фотографии.",
+      "html": "<div style=\"padding:24px;background:#344638\"><button class=\"ds-btn-transparent\">Обсудить проект</button></div>",
+      "css": ".ds-btn-transparent{display:inline-flex;align-items:center;justify-content:center;gap:14px;min-height:54px;padding:15px 26px;border:1px solid transparent;border-radius:var(--radius,3px);font:500 .9375rem/1.4 var(--body,'Golos Text',Arial,sans-serif);text-align:center;cursor:pointer;transition:background .2s,color .2s,border-color .2s;background:transparent;color:var(--white,#fff);border-color:#ffffff75;}.ds-btn-transparent:hover{background:#ffffff18;border-color:var(--white,#fff);}.ds-btn-transparent:focus-visible{outline:2px solid #5b733c;outline-offset:5px;}.ds-btn-transparent:disabled{opacity:.55;cursor:wait}@media(prefers-reduced-motion:reduce){.ds-btn-transparent{transition:none}}"
+    },
+    {
+      "name": "Поле формы",
+      "kind": "input",
+      "refersTo": "field",
+      "description": "Постоянная подпись, белая поверхность и текстовая ошибка.",
+      "html": "<label class=\"ds-field\">Ваше имя<input placeholder=\"Как к вам обращаться\" autocomplete=\"given-name\"></label>",
+      "css": ".ds-field{display:flex;flex-direction:column;gap:10px;color:var(--ink,#202620);font:500 .875rem/1.65 var(--body,'Golos Text',Arial,sans-serif)}.ds-field input{border:1px solid #b5c0ae;padding:14px 16px;height:54px;background:var(--white,#fff);color:var(--ink,#202620);border-radius:var(--radius,3px);font:400 1rem/1.65 var(--body,'Golos Text',Arial,sans-serif);caret-color:var(--green,#344638)}.ds-field input::placeholder{color:#6b7567;opacity:1}.ds-field input:focus-visible{outline:2px solid #5b733c;outline-offset:5px;}.ds-field input[aria-invalid=true]{border-color:var(--error,#a62920)}"
+    },
+    {
+      "name": "Навигация",
+      "kind": "nav",
+      "description": "Тонкая активная линия и спокойная текстовая иерархия. Мобильное раскрытие обеспечивает приложение.",
+      "html": "<nav class=\"ds-nav\" aria-label=\"Разделы\"><a href=\"#projects\" aria-current=\"page\">Проекты</a><a href=\"#prices\">Цены</a><a href=\"#contacts\">Контакты</a></nav>",
+      "css": ".ds-nav{display:flex;gap:24px;min-height:58px;background:var(--white,#fff);border-top:1px solid #e8ebe6;border-bottom:1px solid #e8ebe6}.ds-nav a{display:flex;align-items:center;color:var(--ink,#202620);font:500 .875rem/1.65 var(--body,'Golos Text',Arial,sans-serif);text-decoration:none;border-bottom:2px solid transparent;padding-top:2px}.ds-nav a:hover,.ds-nav a[aria-current]{color:var(--green,#344638);border-color:var(--green,#344638)}.ds-nav a:focus-visible{outline:2px solid #5b733c;outline-offset:5px;}"
+    },
+    {
+      "name": "Фильтр проекта",
+      "kind": "chip",
+      "refersTo": "filter",
+      "description": "Прямоугольный фильтр; выбранное состояние задаётся aria-pressed.",
+      "html": "<div class=\"ds-filters\" role=\"group\" aria-label=\"Тип проекта\"><button aria-pressed=\"true\">Все проекты</button><button aria-pressed=\"false\">Для жизни</button></div>",
+      "css": ".ds-filters{display:flex;gap:9px;flex-wrap:wrap}.ds-filters button{border:1px solid var(--line,#dce1da);background:transparent;color:var(--ink,#202620);padding:11px 20px;min-height:44px;border-radius:var(--radius,3px);font:400 .875rem/1.65 var(--body,'Golos Text',Arial,sans-serif);cursor:pointer}.ds-filters button:hover{border-color:var(--green,#344638)}.ds-filters button[aria-pressed=true]{background:var(--green,#344638);border-color:var(--green,#344638);color:var(--white,#fff)}.ds-filters button:focus-visible{outline:2px solid #5b733c;outline-offset:5px;}"
+    },
+    {
+      "name": "Тариф",
+      "kind": "card",
+      "refersTo": "price-plan",
+      "description": "Плоская рамка, крупная цена и строки состава работ.",
+      "html": "<article class=\"ds-plan\"><h2>Комфорт</h2><div class=\"ds-plan-price\">от 18 000<span>₽/м² · работы</span></div><p>Баланс индивидуальных решений и бюджета.</p><ul><li>Полный комплекс отделки</li><li>Расширенные сценарии освещения</li></ul></article>",
+      "css": ".ds-plan{border:1px solid #cbd4c5;padding:32px;background:var(--white,#fff);color:var(--ink,#202620);font:400 .9375rem/1.65 var(--body,'Golos Text',Arial,sans-serif)}.ds-plan h2{margin:0;font:500 1.6rem/1.18 var(--display,'Manrope',Arial,sans-serif);letter-spacing:-.038em}.ds-plan-price{font:500 2.4rem/1.3 var(--display,'Manrope',Arial,sans-serif);letter-spacing:-.03em;margin:25px 0}.ds-plan-price span{display:block;font:400 .875rem/1.5 var(--body,'Golos Text',Arial,sans-serif);letter-spacing:0;color:var(--muted,#626a63);margin-top:7px}.ds-plan p{color:var(--muted,#626a63)}.ds-plan ul{padding:0;list-style:none;font-size:.875rem;margin:10px 0 35px}.ds-plan li{border-top:1px solid var(--line,#dce1da);padding-top:12px;margin-top:12px}"
+    },
+    {
+      "name": "Вопрос и ответ",
+      "kind": "custom",
+      "description": "Нативное раскрытие между тонкими горизонтальными линиями.",
+      "html": "<details class=\"ds-faq\"><summary>Как формируется смета?<span class=\"ds-plus\" aria-hidden=\"true\"></span></summary><p>После обмера и уточнения состава работ.</p></details>",
+      "css": ".ds-faq{border-top:1px solid #c9d1c5;border-bottom:1px solid #c9d1c5;color:var(--ink,#202620);font:400 1rem/1.65 var(--body,'Golos Text',Arial,sans-serif)}.ds-faq summary{display:flex;align-items:center;justify-content:space-between;gap:20px;list-style:none;padding:23px 0;cursor:pointer;font-size:1rem;font-weight:500;line-height:1.6}.ds-faq summary::-webkit-details-marker{display:none}.ds-faq summary:focus-visible{outline:2px solid #5b733c;outline-offset:5px;}.ds-faq p{font-size:.9375rem;color:var(--muted,#626a63);margin:0 40px 24px 0;max-width:65ch}.ds-plus{flex-shrink:0;position:relative;width:20px;height:20px}.ds-plus:before,.ds-plus:after{content:'';position:absolute;left:2px;right:2px;top:10px;height:1px;background:var(--green,#344638)}.ds-plus:after{transform:rotate(90deg);transition:transform .2s}.ds-faq[open] .ds-plus:after{transform:rotate(0)}@media(prefers-reduced-motion:reduce){.ds-plus:after{transition:none}}"
+    },
+    {
+      "name": "Результат расчёта",
+      "kind": "custom",
+      "refersTo": "calculation-result",
+      "description": "Белая рамочная панель с крупным числом и разбивкой. Значения в примере демонстрационные.",
+      "html": "<div class=\"ds-calc\"><span>Предварительная стоимость</span><strong>2 160 000 ₽</strong><p>Демо-расчёт · не оферта</p><dl><div><dt>Работы</dt><dd>1 440 000 ₽</dd></div><div><dt>Черновые материалы</dt><dd>720 000 ₽</dd></div></dl></div>",
+      "css": ".ds-calc{background:var(--white,#fff);border:1px solid #d5ddcf;padding:36px 38px;display:flex;flex-direction:column;justify-content:center;color:var(--ink,#202620);font:400 .875rem/1.65 var(--body,'Golos Text',Arial,sans-serif)}.ds-calc>span{color:var(--muted,#626a63)}.ds-calc>strong{font:500 clamp(2.1rem,3vw,2.75rem)/1.4 var(--display,'Manrope',Arial,sans-serif);letter-spacing:-.04em;margin:8px 0 0;font-variant-numeric:tabular-nums}.ds-calc>p{font-size:.8125rem;color:var(--muted,#626a63);margin:6px 0 23px}.ds-calc dl{margin:0 0 28px}.ds-calc dl>div{display:flex;gap:15px;justify-content:space-between;border-top:1px solid var(--line,#dce1da);padding:12px 0}.ds-calc dd{margin:0;white-space:nowrap;font-variant-numeric:tabular-nums}"
+    }
+  ],
+  "narrative": {
+    "northStar": "Продуманное пространство",
+    "overview": "Архитектурная сдержанность: широкие плоскости фотографий, спокойная типографика и ясные границы разделов. Белый фон и графитовый текст оставляют место самим пространствам; глубокий оливковый связывает навигацию, расчёт и обращение в единый визуальный язык.\n\nЭто зафиксированная реализация направления из `.impeccable/surfaces/site.md`, а не новая концепция. Демонстрационные проекты и отзывы сохраняют видимые пояснения; оформление не должно превращать их в неподтверждённое доказательство реального опыта.",
+    "keyCharacteristics": [
+      "Фотография пространства крупнее декоративных элементов.",
+      "Контрастная пара Manrope и Golos Text без избыточной жирности.",
+      "Почти прямоугольные элементы управления и плоские разделы.",
+      "Оливковый цвет действия и светлый зелёный фон расчёта."
+    ],
+    "rules": [
+      {
+        "name": "The Action Contrast Rule",
+        "body": "На фотографии и глубоком оливковом фоне использовать светлый шалфей для главного действия; на белом — глубокий оливковый.",
+        "section": "colors"
+      }
+    ],
+    "dos": [
+      "Do сохранять крупную фотографию и читаемую текстовую иерархию.",
+      "Do использовать оливковый и светлый шалфей согласно контрасту поверхности.",
+      "Do сохранять видимый фокус, подписи полей и текстовое объяснение состояний.",
+      "Do явно обозначать демонстрационные проекты, отзывы, цены и результат формы."
+    ],
+    "donts": [
+      "Don't добавлять тени и скругления фотографиям и открытым карточкам.",
+      "Don't заменять локальные Manrope и Golos Text случайной парой шрифтов.",
+      "Don't превращать поясняющие метки демо в декоративные знаки доверия.",
+      "Don't добавлять автопрокрутку в ручной слайдер или игнорировать reduced motion."
+    ]
+  }
+}

@@ -1,0 +1,5 @@
+node_modules/
+.sites/
+.openai/*.local.*
+*.tar.gz
+.impeccable/review/

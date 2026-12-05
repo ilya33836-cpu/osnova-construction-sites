@@ -1,0 +1,126 @@
+[
+  {
+    "path": "/",
+    "title": "Ремонт квартир, коммерческих помещений и фасадов в Москве"
+  },
+  {
+    "path": "/services/",
+    "title": "Услуги"
+  },
+  {
+    "path": "/services/apartments/",
+    "title": "Ремонт квартир"
+  },
+  {
+    "path": "/services/commercial/",
+    "title": "Коммерческие помещения"
+  },
+  {
+    "path": "/services/buildings/",
+    "title": "Ремонт зданий"
+  },
+  {
+    "path": "/services/facades/",
+    "title": "Фасадные работы"
+  },
+  {
+    "path": "/services/interior-finishing/",
+    "title": "Внутренняя отделка"
+  },
+  {
+    "path": "/services/design/",
+    "title": "Дизайн и проектирование"
+  },
+  {
+    "path": "/services/engineering/",
+    "title": "Инженерные системы"
+  },
+  {
+    "path": "/projects/",
+    "title": "Наши проекты"
+  },
+  {
+    "path": "/projects/commercial-work-in-progress/",
+    "title": "Коммерческий объект в работе"
+  },
+  {
+    "path": "/projects/quiet-city/",
+    "title": "Тишина большого города"
+  },
+  {
+    "path": "/projects/light-house/",
+    "title": "Дом, наполненный светом"
+  },
+  {
+    "path": "/projects/open-office/",
+    "title": "Место для новых идей"
+  },
+  {
+    "path": "/projects/urban-facade/",
+    "title": "Новый взгляд на здание"
+  },
+  {
+    "path": "/projects/soft-minimalism/",
+    "title": "Мягкий минимализм"
+  },
+  {
+    "path": "/projects/meeting-point/",
+    "title": "Точка притяжения"
+  },
+  {
+    "path": "/calculator/",
+    "title": "Калькулятор ремонта"
+  },
+  {
+    "path": "/prices/",
+    "title": "Цены на ремонт и отделку"
+  },
+  {
+    "path": "/company/",
+    "title": "О компании"
+  },
+  {
+    "path": "/process/",
+    "title": "Как мы работаем"
+  },
+  {
+    "path": "/guarantees/",
+    "title": "Контроль качества"
+  },
+  {
+    "path": "/reviews/",
+    "title": "Отзывы"
+  },
+  {
+    "path": "/faq/",
+    "title": "Вопросы и ответы"
+  },
+  {
+    "path": "/journal/",
+    "title": "Журнал о ремонте"
+  },
+  {
+    "path": "/journal/before-renovation/",
+    "title": "Что подготовить до начала ремонта"
+  },
+  {
+    "path": "/journal/read-estimate/",
+    "title": "Как читать смету и сравнивать предложения"
+  },
+  {
+    "path": "/journal/facade-system/",
+    "title": "Как выбрать отделку фасада"
+  },
+  {
+    "path": "/contacts/",
+    "title": "Контакты и заявка"
+  },
+  {
+    "path": "/privacy/",
+    "title": "Политика конфиденциальности"
+  },
+  {
+    "path": "/sitemap/",
+    "title": "Карта сайта"
+  }
+]
