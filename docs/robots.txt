@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ilya33836-cpu.github.io/osnova-construction-sites/sitemap/
